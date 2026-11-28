@@ -216,7 +216,7 @@
 	"PSLDiscordBot.Core.Command.Global.Normal.LeaderboardRankTitle": "Rank",
 	"PSLDiscordBot.Core.Command.Global.Normal.LeaderboardReply": "You are at rank {0:calc(+1)}, with statistic of {1}:",
 	"PSLDiscordBot.Core.Command.Global.Normal.LeaderboardRksTitle": "RKS",
-	"PSLDiscordBot.Core.Command.Global.Normal.LeaderboardRowRankFormat": "#{0:calc(+1)}",
+	"PSLDiscordBot.Core.Command.Global.Normal.LeaderboardRowRankFormat": "#{0:calc(+1)}{1:cond:*|}",
 	"PSLDiscordBot.Core.Command.Global.Normal.LeaderboardTotalScoreTitle": "Total Score ({0})",
 	"PSLDiscordBot.Core.Command.Global.Photo.PhotoBestDescription": "Get summary photo of your scores.",
 	"PSLDiscordBot.Core.Command.Global.Photo.PhotoBestError": "Error occurred during uploading:",
